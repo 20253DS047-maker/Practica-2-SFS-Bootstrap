@@ -66,6 +66,16 @@
                   <td>77.2 kg</td>
                   <td><span class="badge bg-secondary">Estable</span></td>
                 </tr>
+                <tr>
+                  <td>2026-11-11</td>
+                  <td>52.1 kg</td>
+                  <td><span class="badge bg-secondary">Estable</span></td>
+                </tr>
+                <tr>
+                  <td>2026-11-17</td>
+                  <td>88.3 kg</td>
+                  <td><span class="badge bg-secondary">Estable</span></td>
+                </tr>
               </tbody>
             </table>
           </div>
@@ -82,12 +92,12 @@
     <script>
       const ctx = document.getElementById('myChart');
       new Chart(ctx, {
-        type: 'bar',
+        type: 'line',
         data: {
-          labels: ['2026-05-12', '2026-06-25', '2026-10-15'],
+          labels: ['2026-05-12', '2026-06-25', '2026-10-15', '2026-11-11', '2026-11-17'],
           datasets: [{
             label: 'Registros de Peso (kg)',
-            data: [74.5, 69.7, 77.2],
+            data: [74.5, 69.7, 77.2, 52.1, 88.3],
             borderWidth: 1
           }]
         },
